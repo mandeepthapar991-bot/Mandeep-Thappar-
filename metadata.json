@@ -1,0 +1,6 @@
+{
+  "name": "Color Sort Puzzle",
+  "description": "A relaxing, minimalist color sorting puzzle game where you pour liquids between tubes to organize them by color. Features multiple levels of increasing difficulty, sound effects, ambient music, an undo system, and helpful hints.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
